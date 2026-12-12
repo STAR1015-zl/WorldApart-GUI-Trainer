@@ -1,7 +1,8 @@
 {
-  "version": "3.1.0",
-  "date": "2026-12-02",
-  "note": "新增进阶功能页（29项）、物品添加页（1053条）、人物属性页（42项）；启动自动连接并显示角色名",
+  "version": "3.2.0",
+  "date": "2026-12-12",
+  "note": "修复游戏更新后失效的采集/经验倍率、炼丹天赋面板、寿元中文提示、背包批量不再改灵石等特殊条目、NPC 属性白名单、留影阶段联动下拉；新增突破封锁清零（实验）；标题栏标注永久免费",
   "download": "https://pan.quark.cn/s/96b6f8257d73",
-  "download_mirror": "https://github.com/haochihc/WorldApart-GUI-Trainer/releases/download/v3.1.0/BWF-Trainer-V3.1.0.exe"
+  "download_mirror": "https://github.com/haochihc/WorldApart-GUI-Trainer/releases/download/v3.2.0/BWF-Trainer-V3.2.0.exe",
+  "sha256": "fc93318a307484b5ceb9e0dcd18b0f6e3df0ad0e6c1a19f8c0d0a9ff7f7c0b8e"
 }
