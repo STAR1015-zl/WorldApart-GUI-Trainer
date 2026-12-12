@@ -1,8 +1,9 @@
 {
   "version": "3.2.0",
   "date": "2026-12-12",
-  "note": "修复游戏更新后失效的采集/经验倍率、炼丹天赋面板、寿元中文提示、背包批量不再改灵石等特殊条目、NPC 属性白名单、留影阶段联动下拉；新增突破封锁清零（实验）；标题栏标注永久免费",
-  "download": "https://pan.quark.cn/s/96b6f8257d73",
-  "download_mirror": "https://github.com/haochihc/WorldApart-GUI-Trainer/releases/download/v3.2.0/BWF-Trainer-V3.2.0.exe",
+  "note": "修复采集/经验倍率、炼丹天赋面板、寿元提示、背包批量不再改灵石、NPC 属性白名单、留影阶段下拉；新增突破封锁清零（实验）",
+  "download": "https://github.com/haochihc/WorldApart-GUI-Trainer/releases/download/v3.2.0/BWF-Trainer-V3.2.0.exe",
+  "download_mirror": "https://github.com/haochihc/WorldApart-GUI-Trainer/releases/latest",
+  "pan": "https://pan.quark.cn/s/96b6f8257d73",
   "sha256": "fc93318a307484b52f47207d0c48e7480824ec0b799d28e3c4259566f3f9e84d"
 }
