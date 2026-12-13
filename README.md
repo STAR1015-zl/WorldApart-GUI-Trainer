@@ -1,6 +1,6 @@
 # 不问凡尘 · 护肝修改器 GUI 版 / WorldApart GUI Trainer
 
-[![Version](https://img.shields.io/badge/version-3.2.0-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
+[![Version](https://img.shields.io/badge/version-3.3.0-green)]() [![Game](https://img.shields.io/badge/game-%E4%B8%8D%E9%97%AE%E5%87%A1%E5%B0%98-orange)]() [![Platform](https://img.shields.io/badge/platform-Windows%20x64-blue)]() [![Free](https://img.shields.io/badge/%E6%B0%B8%E4%B9%85%E5%85%8D%E8%B4%B9-yes-brightgreen)]()
 
 **中文** | [English](#english)
 
@@ -9,6 +9,24 @@
 下载：见右侧 Releases。
 
 ---
+
+## 3.3.0 更新（2026-12-13）
+
+### 新增
+
+- **时间消耗归零**：走路 / 闭关 / 修炼不再推进日期
+- **拍卖报名免费**、**突破必成功**、**突破材料一键备齐**
+- **丹方手册全收齐** / **全部功法直接解锁** / **全部声望拉满** / **全部 NPC 好感拉满**
+- **NPC 复活（全部陨落）**：寿元 +50、回原场景、状态置存活
+
+### 修复
+
+- 游戏 Steam 更新后固定地址补丁失效 → 连接时自动重新解析 RVA 并校验入口字节
+- 经验倍率改到函数入口打补丁；无限生命战斗内不回满；时间归零残留补丁误判
+
+### 移除
+
+- 采集倍率（当前构建尾跳转结构，硬替换会崩）、战斗直接获胜（需 Update 级 hook）、宗门贡献（写入不生效）
 
 ## 3.2.0 更新（2026-12-12）
 
